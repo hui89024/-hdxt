@@ -1,0 +1,40 @@
+/* Reset & Base Styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body, #app { height: 100%; font-family: 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', sans-serif; -webkit-font-smoothing: antialiased; }
+a { text-decoration: none; color: inherit; }
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-thumb { background: #b0b8c4; border-radius: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* Element Plus overrides */
+.el-menu { border-right: none !important; }
+
+/* Global card style */
+.el-card { border-radius: 12px !important; border: none !important; box-shadow: 0 2px 12px rgba(0,0,0,0.05) !important; }
+
+/* Smooth transitions */
+.el-button { transition: all 0.25s ease; }
+
+/* Tag refinement */
+.el-tag { border-radius: 6px !important; }
+
+/* Input refinement */
+.el-input__wrapper { border-radius: 8px !important; }
+.el-textarea__inner { border-radius: 8px !important; }
+
+/* Dialog refinement */
+.el-dialog { border-radius: 16px !important; overflow: hidden; }
+.el-dialog__header { border-bottom: 1px solid #eef0f4; padding: 16px 20px !important; }
+.el-dialog__title { font-weight: 600; color: #1e293b; }
+
+/* Table refinement */
+.el-table th.el-table__cell { background: #f6f8fb !important; font-weight: 600; color: #334155; }
+
+/* Global mobile adaptations */
+@media (max-width: 768px) {
+  .el-dialog { --el-dialog-width: 92% !important; width: 92% !important; margin: 8vh auto !important; }
+  .el-form--inline .el-form-item { display: block; margin-right: 0; margin-bottom: 12px; }
+  .el-col-12, .el-col-6 { max-width: 100% !important; flex: 0 0 100% !important; }
+}
